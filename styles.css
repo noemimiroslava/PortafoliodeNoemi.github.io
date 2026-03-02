@@ -1,0 +1,103 @@
+.section-gray {
+    background: linear-gradient(180deg, #7b7e81, #e9ecef);
+    }
+ .section-gray-2 {
+     background: linear-gradient(180deg, #e9ecef, #dee2e6);
+     }
+
+html {
+     scroll-behavior: smooth;
+     }
+
+
+.profile-img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;   
+  text-align: right;       
+  padding-right: 0;
+  
+}
+
+
+.about-content p {
+  font-size: 1rem;
+  color: #555;
+}
+
+.social-buttons {
+  display: flex;
+  justify-content: flex-end; 
+  gap: 20px;
+}
+
+.social-btn {
+  width: 55px;
+  height: 55px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  transition: 0.3s ease;
+}
+
+.social-btn img {
+  width: 28px;
+  }
+
+.social-btn:hover {
+  transform: translateY(-5px);
+}
+
+
+.skill-circle {
+  width: 120px;
+  height: 120px;
+  background-color: #f1f1f1;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  transition: 0.3s ease;
+}
+
+.skill-circle i {
+  font-size: 3.5rem;
+}
+
+.skill-circle:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.skill-name {
+  font-weight: 500;
+  font-size: 1rem;
+  color: #333;
+}
+
+
+.card {
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.card-img-top {
+  height: 280px;
+  object-fit: cover;
+  transition: 0.4s ease;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.05);  /* pequeño zoom moderno */
+}
